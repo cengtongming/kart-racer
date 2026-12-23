@@ -1,7 +1,7 @@
 ![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
 ![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/cengtongming/kart-racer/rank.svg)
 ![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/cengtongming/kart-racer/reward.svg)
-Competition: https://make.fun/bounty/best-kart-racer-game-20261222-1600
+Competition: [Best Kart Racer Game on make.fun](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
 
 # Turbo Kart GP — Sunset Circuit
 
