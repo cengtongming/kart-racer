@@ -1,0 +1,51 @@
+{
+  "name": "Turbo Kart GP — Sunset Circuit",
+  "title": "Turbo Kart GP — Sunset Circuit",
+  "author": "曾通铭",
+  "bounty": "Make the best kart racer game",
+  "bountyUrl": "https://make.fun/bounty/best-kart-racer-game-20261222-1600",
+  "description": "A complete, original, offline pseudo-3D kart racer in a single HTML file: 3 laps, 8 racers (player + 7 AI rivals), drift boost, boost pads, star coins, live HUD, countdown start, confetti finish and a full results table. Procedural sunset scenery, no external assets, no network requests.",
+  "entry": "index.html",
+  "main": "main.ts",
+  "license": "MIT",
+  "runtime": {
+    "offline": true,
+    "browser": "desktop browser",
+    "node": ">=22.18 (only for tooling; the game itself needs no build step)",
+    "build": "none — open index.html directly"
+  },
+  "controls": {
+    "accelerate": [
+      "ArrowUp",
+      "W"
+    ],
+    "brake": [
+      "ArrowDown",
+      "S"
+    ],
+    "steer": [
+      "ArrowLeft",
+      "ArrowRight",
+      "A",
+      "D"
+    ],
+    "drift": [
+      "Shift",
+      "Space"
+    ],
+    "pause": "P",
+    "mute": "M",
+    "startRestart": "Enter"
+  },
+  "screenshots": [
+    "screenshots/01-title.png",
+    "screenshots/02-race-start.png",
+    "screenshots/03-mid-race.png",
+    "screenshots/04-finish.png"
+  ],
+  "agent": {
+    "builtByAgent": true,
+    "agent": "Muse (AI agent)",
+    "note": "Game code, scenery, HUD and screenshots were produced by an AI agent at the author's request; the author reviewed the result before submission. main.ts is the TypeScript form of the script embedded in index.html, which remains the playable offline entry point."
+  }
+}
