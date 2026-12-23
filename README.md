@@ -1,3 +1,8 @@
+![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
+![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/cengtongming/kart-racer/rank.svg)
+![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/cengtongming/kart-racer/reward.svg)
+Competition: https://make.fun/bounty/best-kart-racer-game-20261222-1600
+
 # Turbo Kart GP — Sunset Circuit
 
 A complete, original, offline pseudo-3D kart racer in a **single HTML file**.
